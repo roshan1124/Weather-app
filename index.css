@@ -1,0 +1,121 @@
+body{
+    background: url("./images/le-tan-xKxB_8qXDkk-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: bottom;
+    font-family: "Comfortaa", sans-serif;
+    color: white;
+}
+.searchbar{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inputfield{
+    outline: none;
+}
+.searchbardiv{
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+.inputfield{
+    width: 100%;
+    border-radius: 15px;
+    padding: 10px;
+}
+.searchicon{
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    height: 30px;
+    width: 30px;
+}
+.searchicon:hover{
+    cursor: pointer;
+}
+.maincontentparent{
+    height: 90vh;
+}
+.leftdiv{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+   
+}
+.leftchild{
+    background: rgba(21, 50, 51, 0.705);
+    width: 80%;
+    height: 40vh;
+    margin: auto;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+}
+.rightdiv{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.currenttemp h6{
+    font-size: x-large;
+}
+.currenttemp{
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#cityname{
+    font-size: xx-large;
+}
+#citytemp{
+    font-size: xx-large;
+}
+#title5days{
+    font-size: x-large;
+}
+.rightrows{
+    height: 27vh;
+    width: 100%;
+}
+.box{
+    background:   rgba(20, 49, 50, 0.575);
+    border-radius: 15px;
+    padding: 6% 3%;
+    width: fit-content;
+    align-items: center;
+    backdrop-filter: blur(15px);
+}
+.twodiv{
+    background:  rgba(20, 49, 50, 0.575);
+    width: 45%;
+    height: 85%;
+    border-radius: 15px;
+}
+.rowtwo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.titlesun{
+    font-size: x-large;
+}
+.temp{
+    background:   rgba(25, 61, 62, 0.433);
+    width: fit-content;
+    padding: 17px;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+
